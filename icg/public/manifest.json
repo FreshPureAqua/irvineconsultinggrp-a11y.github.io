@@ -8,9 +8,9 @@
       "type": "image/x-icon"
     },
     {
-      "src": "icg-logo-dark.png",
+      "src": "icg-logo.png",
       "type": "image/png",
-      "sizes": "2135x861"
+      "sizes": "1762x948"
     }
   ],
   "start_url": ".",

@@ -142,14 +142,14 @@ export const teamMembers = [
     linkedinUrl: "https://www.linkedin.com/in/rohan-bharti-3148a2292/",
   },
   {
-    id: "sahana",
-    name: "Sahana Chockalingam",
+    id: "eric",
+    name: "Eric Zheng",
     role: "Director of Technology",
     categories: ["directors"],
-    committees: ["ProDev"],
-    headshotSrc: headshotV2("Sahana Chockalingam.png"),
+    committees: [],
+    headshotSrc: headshotV2("Eric Zheng.png"),
     hoverSrc: null,
-    linkedinUrl: "https://www.linkedin.com/in/sahanachockalingam/",
+    linkedinUrl: "https://www.linkedin.com/in/eric-zheng1/",
   },
   {
     id: "joel",
@@ -244,16 +244,6 @@ export const teamMembers = [
     linkedinUrl: "https://www.linkedin.com/in/akash-kalita-374194296",
   },
   {
-    id: "eric",
-    name: "Eric Zheng",
-    role: "Consultant",
-    categories: ["associates"],
-    committees: [],
-    headshotSrc: headshotV2("Eric Zheng.png"),
-    hoverSrc: null,
-    linkedinUrl: "https://www.linkedin.com/in/eric-zheng1/",
-  },
-  {
     id: "ethan",
     name: "Ethan Huang",
     role: "Consultant",
@@ -271,7 +261,7 @@ export const teamMembers = [
     committees: [],
     headshotSrc: headshotV2("Lucia Morales.png"),
     hoverSrc: null,
-    linkedinUrl: "https://www.linkedin.com/in/lucia-a-moraless",
+    linkedinUrl: "https://www.linkedin.com/in/lucia-a-morales/",
   },
   {
     id: "megan",
@@ -322,6 +312,16 @@ export const teamMembers = [
     headshotSrc: headshotV2("Ian Su.png"),
     hoverSrc: null,
     linkedinUrl: "https://www.linkedin.com/in/iansu04/",
+  },
+  {
+    id: "sahana",
+    name: "Sahana Chockalingam",
+    role: "Director of Technology",
+    categories: ["alumni"],
+    committees: [],
+    headshotSrc: headshotV2("Sahana Chockalingam.png"),
+    hoverSrc: null,
+    linkedinUrl: "https://www.linkedin.com/in/sahanachockalingam/",
   },
 
   // ==================== ADVISORS ====================
